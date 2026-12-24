@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JellyPlayer Support</title>
+  <meta name="description" content="Help for iPhone, iPad, Mac and Apple TV.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="violet">
+    <svg viewBox="0 0 116 88" aria-hidden="true">
+      <rect x="10" y="10" width="96" height="58" rx="12" fill="#fff" fill-opacity=".16" stroke="#fff" stroke-width="4"/>
+      <path fill="#fff" d="M50 27.500v23a3 3 0 0 0 4.600 2.500l18-11.500a3 3 0 0 0 0-5l-18-11.500a3 3 0 0 0-4.600 2.500z"/>
+      <path stroke="#fff" stroke-width="4" stroke-linecap="round" d="M42 80h32"/>
+    </svg>
+    <h1>JellyPlayer</h1>
+    <p>Help for iPhone, iPad, Mac and Apple TV.</p>
+    <nav><a href="../">All apps</a><a href="./" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+  </header>
+  <main>
+    <h2>First steps</h2>
+    <div class="card"><h3>Do I need a Jellyfin server?</h3><p>Not on iPhone, iPad and Mac: choose “Use Without a Server” and play your own video files. On Apple TV the app plays from a server only. <a href="https://jellyfin.org">Jellyfin</a> is free software that you or someone you know runs; JellyPlayer comes without any films or shows.</p></div>
+    <div class="card"><h3>Signing in</h3><p>Enter the address of your server, for example <code>192.168.1.20:8096</code> or <code>https://media.example.com</code>, then your user name and password, or use Quick Connect.</p></div>
+    <div class="card"><h3>No server at hand?</h3><p>The Jellyfin project runs a public one for trying things out: <code>https://demo.jellyfin.org/stable</code>, user <code>demo</code>, no password. It holds a few free films, starts afresh now and then, and does not permit downloads.</p></div>
+    <div class="card"><h3>The server is not found</h3><p>Check that the device is in the same network as the server, that “Local Network” is allowed for JellyPlayer in the system’s privacy settings, and that the address opens in a browser.</p></div>
+
+    <h2>Your own files</h2>
+    <div class="card"><h3>iPhone and iPad</h3><p>Put videos into the folder “JellyPlayer” in the Files app, or copy them over a cable with Finder. They appear under Downloads.</p></div>
+    <div class="card"><h3>Mac</h3><p>Put videos into the folder “JellyPlayer” inside your Movies folder. Subtitles with the same name are found by themselves.</p></div>
+
+    <h2>Downloads</h2>
+    <div class="card"><h3>There is no Download button</h3><p>The administrator of the server decides who may save videos. In Jellyfin this is “Allow media downloads” in the settings of the user.</p></div>
+    <div class="card"><h3>A download waits</h3><p>It waits for a network that your settings allow. Look at Networks and Limits in the settings, and at whether all downloads are paused. An interrupted download goes on where it stopped.</p></div>
+    <div class="card"><h3>Always have the next episodes</h3><p>Open a series and choose how many episodes to keep. Watched ones are deleted if you wish. Files you downloaded by hand or added yourself are never deleted by this.</p></div>
+
+    <h2>Playing</h2>
+    <div class="card"><h3>Which formats work?</h3><p>MKV, MP4, MOV, AVI, WebM, TS and others, with H.264, HEVC, AV1, VP9, MPEG-2 and more, HDR10, HLG and Dolby Vision, and SRT, ASS, VTT and PGS subtitles. Files with copy protection do not play.</p></div>
+    <div class="card"><h3>Skipping intros</h3><p>This needs times that a plugin on the server finds, or chapters in the file. “Skip Intros Automatically” can be turned on for each series.</p></div>
+    <div class="card"><h3>Something does not play</h3><p>Write an email with the format, which the detail page of the video shows.</p></div>
+
+    <h2>Apple TV and remote control</h2>
+    <div class="card"><h3>Control another device from an iPhone</h3><p>Macs and Apple TVs can be controlled by default. For an iPhone or iPad, turn on “Allow Control from Other Devices” in its settings. Then open the remote on your iPhone. An Apple TV is added once with a code that it shows under Settings, Remote Control.</p></div>
+
+    <h2>Contact</h2>
+    <p>Write to <a href="mailto:app.support.lucy.schelbach@gmail.com?subject=JellyPlayer%20Support">app.support.lucy.schelbach@gmail.com</a> and name your device and version. The app does that for you under Settings, Write an Email. Please never send your password.</p>
+
+    <h2>Credits</h2>
+    <p>JellyPlayer is an independent app and not affiliated with the Jellyfin project. The licenses of the software it uses are in the app under Settings, Licenses.</p>
+    <p>The pictures of the app in the App Store show films by the <a href="https://studio.blender.org/films/">Blender Foundation and Blender Studio</a>: Big Buck Bunny, Caminandes, Charge, Coffee Run, Cosmos Laundromat, Elephants Dream, Hero, Sintel, Spring, Sprite Fright, Tears of Steel and Wing It!, licensed under <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution</a>.</p>
+  </main>
+  <footer>JellyPlayer · © 2026 Lucy Schelbach</footer>
+</body>
+</html>
