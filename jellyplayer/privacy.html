@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy Policy – JellyPlayer</title>
-  <meta name="description" content="What you watch is your business. Last changed on December 24, 2026.">
+  <meta name="description" content="What you watch is your business. Last changed on December 26, 2026.">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -15,7 +15,7 @@
       <path stroke="#fff" stroke-width="4" stroke-linecap="round" d="M42 80h32"/>
     </svg>
     <h1>Privacy Policy</h1>
-    <p>What you watch is your business. Last changed on December 24, 2026.</p>
+    <p>What you watch is your business. Last changed on December 26, 2026.</p>
     <nav><a href="../">All apps</a><a href="./">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav>
   </header>
   <main>
@@ -26,8 +26,12 @@
     <p>If you sign in to a Jellyfin server, the app talks to that server directly. It sends what the server needs to do its work: your user name and password when signing in, the name of your device, a random device number and the version of the app, and what you watch and how far. If you are an administrator, your changes to the library go there too.</p>
     <p>The server is run by you or by someone you chose, not by the developer. What it stores, and whether it asks other services for pictures, descriptions or subtitles, is up to whoever runs it. If its address starts with http instead of https, the connection is not encrypted.</p>
 
+<h2>Other services, only if you connect them</h2>
+<p>If you connect a service that you run yourself, such as Sonarr, Radarr, qBittorrent or Transmission, the app sends your key or your user name and password to that server, and what you change there. They are kept in the system’s keychain. Posters of titles you look up there come straight from the picture servers the service names, for example those of TheTVDB and TMDB, which see your IP address as any website does.</p>
+<p>If you connect a Trakt account, you sign in on Trakt’s own page and the app receives a key, kept in the keychain. The app asks Trakt for recommendations and tells it which of them you do not want to see again. It does not tell Trakt what you watch. Trakt’s privacy policy applies to your account there. To disconnect, open Settings, Trakt in the app and choose Disconnect. That removes the key from the device and tells Trakt that it is no longer valid. You can also withdraw the app’s access in the settings of your Trakt account. JellyPlayer uses Trakt but is not endorsed or certified by Trakt.</p>
     <h2>What the app stores</h2>
-    <p>The address of your server, settings, downloads, and what you have watched are stored on your device. The key that keeps you signed in is in the system’s keychain; your password is not stored.</p>
+    <p>The address of your server, settings, downloads, and what you have watched are stored on your device. The key that keeps you signed in is in the system’s keychain; your password for Jellyfin is not stored.</p>
+<p>On iPhone, iPad and Mac, the connections to your Jellyfin server and to services of your own (address, user name, and key or password) are also kept in your iCloud Keychain, so that your other devices can use them. Apple encrypts it from end to end; neither Apple nor the developer can read it. If iCloud Keychain is off, they stay on the device.</p>
     <p>Widgets, and the top row of the Apple TV’s Home Screen, get the titles and pictures of what you are watching. This stays on the device.</p>
 
     <h2>Remote control</h2>
@@ -37,7 +41,7 @@
     <p>Local Network: to reach a server or player at home. Bluetooth: for the remote control. Location: only if you make rules for certain Wi-Fi networks, because the system reveals the name of a network only with this permission; the app does not read or store where you are. Notifications: to tell you when a download is finished. You can withdraw each in the system settings.</p>
 
     <h2>Deleting data</h2>
-    <p>Signing out removes your sign-in from the device. Deleting the app removes what it stored there; on a Mac, the videos in the folder Movies/JellyPlayer remain until you delete them. What is on your server can only be deleted there.</p>
+    <p>Signing out removes your sign-in from the device and its entry from iCloud Keychain. Removing a service removes it from all your devices; a note that it was removed, with its address but without the key, remains in iCloud Keychain. Deleting the app removes what it stored there; on a Mac, the videos in the folder Movies/JellyPlayer remain until you delete them. What is on your server can only be deleted there.</p>
 
     <h2>Information from Apple</h2>
     <p>If you have agreed in the system settings to share analytics with app developers, Apple may pass on crash reports and usage figures that do not identify you. Apple’s privacy policy applies to that.</p>
